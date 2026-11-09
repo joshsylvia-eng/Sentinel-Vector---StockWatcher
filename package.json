@@ -55,6 +55,7 @@
       "artifactName": "SentinelVector-StockWatcher-Setup-${version}.exe",
       "runAfterFinish": true,
       "deleteAppDataOnUninstall": false
-    }
+    },
+    "publish": null
   }
 }

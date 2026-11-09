@@ -1844,6 +1844,10 @@ function wireEvents() {
     }
   });
 
+  // Toolbar shortcuts for the same actions as Settings → Backup.
+  $('#tbExportBtn').addEventListener('click', () => $('#exportBtn').click());
+  $('#tbImportBtn').addEventListener('click', () => $('#importBtn').click());
+
   $('#columnMenu').addEventListener('change', (event) => handleColumnToggle(event.target));
   $('#columnSettings').addEventListener('change', (event) => handleColumnToggle(event.target));
   $('#columnMenu').addEventListener('click', (event) => {
